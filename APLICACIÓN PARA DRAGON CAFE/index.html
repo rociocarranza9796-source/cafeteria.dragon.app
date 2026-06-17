@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Dragón - App Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mobile-wrapper">
+        
+        <div id="sidebar-menu" class="sidebar-container">
+            <div class="sidebar-header">
+                <button class="close-sidebar-btn" onclick="toggleSidebar()">✕</button>
+            </div>
+            <div class="sidebar-profile-box">
+                <div class="sidebar-avatar">
+                    <img src="logo.png" alt="Foto de perfil de usuario">
+                </div>
+                <h3 class="sidebar-username">Comunidad Dragón</h3>
+                <p class="sidebar-account-type">Cliente Premium ⭐</p>
+            </div>
+            <div class="sidebar-info-list">
+                <div class="info-item-row">
+                    <span class="info-label">Cuenta Registrada</span>
+                    <span class="info-value">hola@cafeteriadragon.com</span>
+                </div>
+                <div class="info-item-row">
+                    <span class="info-label">Teléfono</span>
+                    <span class="info-value">+54 11 3456-7890</span>
+                </div>
+                <div class="info-item-row">
+                    <span class="info-label">Miembro Desde</span>
+                    <span class="info-value">Diciembre 2025</span>
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <p>© 2026 Cafetería Dragón S.A.</p>
+            </div>
+        </div>
+        <div id="sidebar-overlay" class="sidebar-overlay-hidden" onclick="toggleSidebar()"></div>
+
+        <header class="main-header">
+            <button class="hamburger-menu-btn" onclick="toggleSidebar()">
+                <span class="bar-line"></span>
+                <span class="bar-line"></span>
+                <span class="bar-line"></span>
+            </button>
+
+            <div class="header-text-block">
+                <span class="location-tag">SUCURSAL MORENO</span>
+                <h1 class="logo-text">CAFETERÍA <span>DRAGÓN</span></h1>
+            </div>
+            
+            <div class="brand-logo-container">
+                <img src="logo.png" alt="Logo Oficial Cafetería Dragón" class="dragon-logo-img">
+            </div>
+        </header>
+
+        <div class="content-scroll">
+
+            <div id="pantalla-inicio" class="app-screen">
+                
+                <section class="app-section">
+                    <div class="progress-card">
+                        <div class="progress-header">
+                            <h3>Club Dragón</h3>
+                            <span class="counter-text">4 / 10</span>
+                        </div>
+                        <p class="progress-desc">Te faltan 2 cafés para tu próximo regalo</p>
+                        
+                        <div class="coffee-stamps-grid">
+                            <div class="stamp-box active"><span class="smoke-particle"></span><span class="animated-cup">☕</span></div>
+                            <div class="stamp-box active"><span class="smoke-particle"></span><span class="animated-cup">☕</span></div>
+                            <div class="stamp-box active"><span class="smoke-particle"></span><span class="animated-cup">☕</span></div>
+                            <div class="stamp-box active"><span class="smoke-particle"></span><span class="animated-cup">☕</span></div>
+                            <div class="stamp-box">☕</div>
+                            <div class="stamp-box">☕</div>
+                            <div class="stamp-box">☕</div>
+                            <div class="stamp-box">☕</div>
+                            <div class="stamp-box">☕</div>
+                            <div class="stamp-box bonus">🎁</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="app-section">
+                    <div class="section-header-flex">
+                        <h2 class="section-title">Recomendados de la Semana</h2>
+                        <button class="link-ver-mas" onclick="cambiarPantalla('pantalla-menu', 'btn-nav-menu')">Ver menú completo</button>
+                    </div>
+                    
+                    <div class="products-extended-grid">
+                        <div class="product-card-premium">
+                            <div class="product-img-container">
+                                <img src="sirviendo.png" alt="Café Filtrado" class="product-local-img">
+                                <span class="badge-tag">Preparación En Vivo</span>
+                            </div>
+                            <div class="product-body">
+                                <h4>Moka</h4>
+                                <p class="product-sub">Expresso más base de chocolate y leche texturizada.</p>
+                                <div class="product-footer">
+                                    <span class="price">$6.000</span>
+                                    <button class="add-btn-action" onclick="toast('Café Filtrado')">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card-premium">
+                            <div class="product-img-container">
+                                <img src="sanguches.png" alt="Berlinesa Especial" class="product-local-img">
+                                <span class="badge-tag">¡Recien preparados!</span>
+                            </div>
+                            <div class="product-body">
+                                <h4>Fosforitos</h4>
+                                <p class="product-sub">Abundante Jamon y Queso.</p>
+                                <div class="product-footer">
+                                    <span class="price">$8.000</span>
+                                    <button class="add-btn-action" onclick="toast('Berlinesa Especial')">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-header-flex" style="margin-top: 20px;">
+                        <h2 class="section-title">Próximos Eventos Culturales</h2>
+                    </div>
+                    <div class="event-banner-large" onclick="cambiarPantalla('pantalla-pedidos', 'btn-nav-pedidos')">
+                        <div class="event-badge-date">DOM 28 DIC</div>
+                        <div class="event-main-content">
+                            <h3>Feria de Vinilos & DJ Session</h3>
+                            <p>Barra de filtrados exclusivos, música analógica y feria gráfica en el patio de Moreno.</p>
+                        </div>
+                        <div class="event-footer-action">
+                            <span>Con conocer cronograma y horarios →</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div id="pantalla-menu" class="app-screen active">
+                <section class="app-section menu-view-scroll-box">
+                    <h2 class="section-title-menu">Nuestra Carta Artesanal</h2>
+                    
+                    <div class="menu-category-block">
+                        <h3 class="category-title">☕ Cafés</h3>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Latte</h4>
+                                <p>Espresso con leche texturizada (más leche que café).</p>
+                            </div>
+                            <span class="menu-item-price">$4.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Americano</h4>
+                                <p>Extracción de 30ml con base de agua.</p>
+                            </div>
+                            <span class="menu-item-price">$4.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Espresso</h4>
+                                <p>Extracción pura de 30ml.</p>
+                            </div>
+                            <span class="menu-item-price">$3.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Capuccino</h4>
+                                <p>Espresso más leche texturizada y canela.</p>
+                            </div>
+                            <span class="menu-item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Moka</h4>
+                                <p>Espresso más base de chocolate y leche texturizada.</p>
+                            </div>
+                            <span class="menu-item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Vainilla / Caramel Latte</h4>
+                                <p>Extracción de 30ml con base de caramelo o vainilla más leche texturizada.</p>
+                            </div>
+                            <span class="menu-item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Piccolo</h4>
+                                <p>Espresso y leche texturizada.</p>
+                            </div>
+                            <span class="menu-item-price">$3.800</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Doppio</h4>
+                                <p>Doble espresso 60ml.</p>
+                            </div>
+                            <span class="menu-item-price">$4.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Macchiato</h4>
+                                <p>Espresso con espuma de leche.</p>
+                            </div>
+                            <span class="menu-item-price">$3.800</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Ristretto</h4>
+                                <p>Extracción corta de 15ml.</p>
+                            </div>
+                            <span class="menu-item-price">$3.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Lungo</h4>
+                                <p>Extracción de 50ml con base de agua.</p>
+                            </div>
+                            <span class="menu-item-price">$3.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Flat White</h4>
+                                <p>Doble espresso más leche texturizada.</p>
+                            </div>
+                            <span class="menu-item-price">$5.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Long Black</h4>
+                                <p>Extracción de 60ml con base de agua.</p>
+                            </div>
+                            <span class="menu-item-price">$4.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Honey Americano</h4>
+                                <p>Extracción de 30ml con base de agua y miel.</p>
+                            </div>
+                            <span class="menu-item-price">$5.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Orange Americano</h4>
+                                <p>Extracción de 30ml en rodaja de naranja con base de agua.</p>
+                            </div>
+                            <span class="menu-item-price">$5.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Pistaccio Latte</h4>
+                                <p>Espresso más leche texturizada con base de salsa de pistacho.</p>
+                            </div>
+                            <span class="menu-item-price">$6.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Nutella Latte</h4>
+                                <p>Extracción de 30ml con base de Nutella más leche texturizada.</p>
+                            </div>
+                            <span class="menu-item-price">$6.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Pink Latte / Rainbow Latte</h4>
+                                <p>Espresso más leche texturizada y art latte en color.</p>
+                            </div>
+                            <span class="menu-item-price">$5.800</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-category-block">
+                        <h3 class="category-title">🍊 Exprimidos</h3>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Naranja</h4>
+                            </div>
+                            <span class="menu-item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Limonada</h4>
+                                <p>Con menta, jengibre y almíbar.</p>
+                            </div>
+                            <span class="menu-item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Pomelada</h4>
+                            </div>
+                            <span class="menu-item-price">$6.000</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-category-block">
+                        <h3 class="category-title">🍌 Licuados</h3>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Banana</h4>
+                            </div>
+                            <div class="menu-price-split">
+                                <span>Agua: <strong>$6.000</strong></span>
+                                <span>Leche: <strong>$6.500</strong></span>
+                            </div>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Frutas de Estación</h4>
+                            </div>
+                            <div class="menu-price-split">
+                                <span>Agua: <strong>$6.000</strong></span>
+                                <span>Leche: <strong>$6.500</strong></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category-block">
+                        <h3 class="category-title">🥤 Smoothies</h3>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Verde</h4>
+                                <p>Manzana verde, kiwi, banana y leche de almendras.</p>
+                            </div>
+                            <span class="menu-item-price">$9.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Naranja</h4>
+                                <p>Naranja, zanahoria, jengibre, miel, banana y leche de almendras.</p>
+                            </div>
+                            <span class="menu-item-price">$8.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Violeta</h4>
+                                <p>Frutos rojos, chía, banana y leche de almendras.</p>
+                            </div>
+                            <span class="menu-item-price">$9.500</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-category-block">
+                        <h3 class="category-title">🫖 Té de Origen</h3>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Taza</h4>
+                            </div>
+                            <span class="menu-item-price">$9.500</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Tetera</h4>
+                            </div>
+                            <span class="menu-item-price">$8.500</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-category-block">
+                        <h3 class="category-title">💧 Bebidas sin Alcohol</h3>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Agua</h4>
+                            </div>
+                            <span class="menu-item-price">$3.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Soda</h4>
+                            </div>
+                            <span class="menu-item-price">$3.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Gaseosa</h4>
+                            </div>
+                            <span class="menu-item-price">$4.000</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-category-block">
+                        <h3 class="category-title">🍺 Bebidas Alcohólicas</h3>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Cerveza Artesanal en Lata</h4>
+                                <p>Regular (Consultar opciones)</p>
+                            </div>
+                            <span class="menu-item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Cerveza Artesanal en Lata</h4>
+                                <p>Especiales con café y/o chocolate</p>
+                            </div>
+                            <span class="menu-item-price">$8.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Vermú La Fuerza con Soda</h4>
+                                <p>Rojo, Blanco, Primavera, Sideral.</p>
+                            </div>
+                            <span class="menu-item-price">$8.000</span>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-info">
+                                <h4>Gin Tonic</h4>
+                            </div>
+                            <span class="menu-item-price">$8.000</span>
+                        </div>
+                        <!-- TOSTONES -->
+
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+🍞 Tostones
+    </h3>
+
+
+    <div class="menu-item-row">
+
+
+
+        <div class="menu-item-info">
+            <h4>
+                Avocado Toast
+            </h4>
+
+            <p>
+                Pan de molde (integral o blanco), palta, jamón natural,
+                tomates confitados, huevos poché y queso crema.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $6.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Mediterránea
+            </h4>
+
+            <p>
+                Pan de molde (integral o blanco), pesto de tomate,
+                aceitunas negras, ricota y albahaca.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $7.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Avocado Veggie
+            </h4>
+
+            <p>
+                Pan de molde (integral o blanco), espinacas salteadas
+                con salsa bechamel y queso gratinado.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $7.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Bechamel con Espinacas
+            </h4>
+
+            <p>
+                Pan de molde (integral o blanco), espinacas salteadas
+                con salsa bechamel y queso gratinado.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $7.500
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- SÁNDWICHES -->
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+        🥪 Sándwiches
+    </h3>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Jamón Natural y Queso
+            </h4>
+
+            <p>
+                Podés sumarle palta, tomate o huevos revueltos
+                (adicional).
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Capresse
+            </h4>
+
+            <p>
+                Tomates confitados, albahaca y queso danbo.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Pan Nube
+            </h4>
+
+            <p>
+                Pan sin harina hecho con claras de huevo,
+                con rúcula, tomate y queso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Bagel
+            </h4>
+
+            <p>
+                Consultar rellenos.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Fosforitos
+            </h4>
+
+            <p>
+                Jamón y queso.
+                En pan tipo ciabatta o pan de molde.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- FRENCH TOAST -->
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+        🍓 French Toast
+    </h3>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Dulce 1
+            </h4>
+
+            <p>
+                Con frutas de estación y miel.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Dulce 2
+            </h4>
+
+            <p>
+                Con Nutella y frutos rojos.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $10.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Salado 1
+            </h4>
+
+            <p>
+                Con jamón natural, huevos revueltos y queso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $10.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Salado 2
+            </h4>
+
+            <p>
+                Con tomate y queso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Salado 3
+            </h4>
+
+            <p>
+                Con tomates confitados y espinacas
+                con salsa bechamel.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $10.500
+        </span>
+
+    </div>
+    <!-- SIN TACC -->
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+        🌾 Sin TACC
+    </h3>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Cuadraditos
+            </h4>
+
+            <p>
+                Brownie, lemonie, carrot, manzana
+                (consultar disponibilidad).
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $4.800
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Alfajores
+            </h4>
+
+            <p>
+                Consultar disponibilidad.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $4.800
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- CROISSANTS -->
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+        🥐 Croissants
+    </h3>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Croissant 1
+            </h4>
+
+            <p>
+                Rellena de mermelada (frutos rojos).
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $4.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Croissant 2
+            </h4>
+
+            <p>
+                Rellena de crema pastelera.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Croissant 3
+            </h4>
+
+            <p>
+                Rellena de dulce de leche.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Croissant 4
+            </h4>
+
+            <p>
+                Rellena de Nutella.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Croissant 5
+            </h4>
+
+            <p>
+                Jamón natural y queso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Croissant 6
+            </h4>
+
+            <p>
+                Rellena con tomates confitados y queso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.000
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- DESAYUNOS Y MERIENDAS -->
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+        🥣 Desayunos y Meriendas
+    </h3>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Yogurt con Frutas de Estación
+            </h4>
+
+            <p>
+                Tazón de yogurt griego natural con frutas de estación.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Pudín de Chía
+            </h4>
+
+            <p>
+                Con mermelada de frutos rojos (apto vegan).
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Avocado Toast (Mediterránea)
+            </h4>
+
+            <p>
+                Pan de molde, huevos revueltos, palta,
+                tomates confitados.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $6.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Huevos Revueltos 1
+            </h4>
+
+            <p>
+                Con palta, tomate cherry, jamón natural
+                y pan de molde.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $10.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Huevos Revueltos 2
+            </h4>
+
+            <p>
+                Con palta, panceta y pan de molde tostado.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $10.500
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- OTRAS OPCIONES -->
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+        🍪 Otras Opciones
+    </h3>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Alfajores
+            </h4>
+
+            <p>
+                Consultar opciones del día.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $4.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Danesas
+            </h4>
+
+            <p>
+                Consultar opciones del día.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Limonie
+            </h4>
+
+            <p>
+                Brownie de limón.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Cookies
+            </h4>
+
+            <p>
+                Consultar opciones del día.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Brownie con Nuez y Dulce de Leche
+            </h4>
+
+        </div>
+
+        <span class="menu-item-price">
+            $4.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Brownie con Nuez y Nutella
+            </h4>
+
+        </div>
+
+        <span class="menu-item-price">
+            $4.800
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+            <h4>
+                Brownie con Nuez
+            </h4>
+
+        </div>
+
+        <span class="menu-item-price">
+            $4.000
+        </span>
+        
+    </div>
+        
+</div>
+
+</div>
+                    </div>
+        <!-- BEBIDAS -->
+<div class="menu-category-block">
+
+    <h3 class="category-title">
+        🧊 Bebidas
+    </h3>
+
+
+    <h4 class="menu-subtitle">
+        Cafés Fríos
+    </h4>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Ice Aero Americano
+            </h4>
+
+            <p>
+                Base de agua y espresso fresco vaporizado.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $6.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Ice Latte
+            </h4>
+
+            <p>
+                Leche fría emulsionada con un shot de espresso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $7.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Ice Vainilla Caramel Latte
+            </h4>
+
+            <p>
+                Leche fría emulsionada con triple shot de espresso,
+                con vainilla o caramelo.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $7.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Ice Flat White
+            </h4>
+
+            <p>
+                Leche fría emulsionada con doble shot de espresso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $7.500
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Strawberry Latte
+            </h4>
+
+            <p>
+                Base de pulpas de frutilla, leche emulsionada fría
+                y doble espresso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Ice Nutella Latte
+            </h4>
+
+            <p>
+                Base de Nutella y avellanas, leche emulsionada fría
+                y doble espresso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Ice Capuccino Dulce de Leche
+            </h4>
+
+            <p>
+                Base de dulce de leche y avellanas, leche emulsionada
+                fría y doble espresso.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Frapuccino Frutilla
+            </h4>
+
+            <p>
+                Licuado a base de café, hielo y frutillas con crema.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Frapuccino Banana
+            </h4>
+
+            <p>
+                Licuado a base de café, hielo, bananas y miel.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Frapuccino Dulce de Leche
+            </h4>
+
+            <p>
+                Licuado a base de café, hielo y dulce de leche con crema.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $8.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Affogato
+            </h4>
+
+            <p>
+                Bocha de helado de crema americana ahogada en espresso mediano.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $9.000
+        </span>
+
+    </div>
+
+
+    <div class="menu-item-row">
+
+        <div class="menu-item-info">
+
+            <h4>
+                Cold Brew
+            </h4>
+
+            <p>
+                Café macerado en frío por 24 hs.
+            </p>
+
+        </div>
+
+        <span class="menu-item-price">
+            $7.000
+        </span>
+
+    </div>
+
+
+    <h4 class="menu-item-price">
+        Cafés Filtrados
+    </h4>
+
+
+    <h4 class="itew">
+    Métodos Manuales (220 ml / 400 ml)
+</h4>
+
+
+<div class="menu-item-row">
+
+    <div class="menu-item-info">
+
+        <h4>
+            V60
+        </h4>
+
+        <p>
+            Viaje sensorial único.
+        </p>
+
+    </div>
+
+    <span class="menu-item-price">
+        $6.000 / $6.000
+    </span>
+
+</div>
+
+<div class="menu-item-row">
+
+    <div class="menu-item-info">
+
+        <h4>
+            Aeropress
+        </h4>
+
+        <p>
+            Exploración del lado más íntimo y apasionado del café.
+        </p>
+
+    </div>
+
+    <span class="menu-item-price">
+        $7.000 / $7.000
+    </span>
+
+</div>
+
+
+<div class="menu-item-row">
+
+    <div class="menu-item-info">
+
+        <h4>
+            Chemex
+        </h4>
+
+        <p>
+            Para disfrutar el aroma y la belleza del café.
+        </p>
+
+    </div>
+
+    <span class="menu-item-price">
+        $7.500 / $7.500
+    </span>
+
+</div>
+
+        </div>
+
+                    <div class="menu-additional-box">
+                        <h4>➕ Adicionales</h4>
+                        <div class="additional-row"><span>Leche de Almendras</span> <strong>$500</strong></div>
+                        <div class="additional-row"><span>Descremada</span> <strong>$500</strong></div>
+                        <div class="additional-row"><span>Deslactosada</span> <strong>$500</strong></div>
+                    </div>
+                </section>
+            </div>
+
+            <div id="pantalla-cupones" class="app-screen">
+                <section class="app-section">
+                    <h2 class="section-title" style="margin-bottom: 16px;">Tus Beneficios Activos</h2>
+                    <div class="cupones-container-list">
+                        <div class="ticket-coupon coupon-orange">
+                            <div class="ticket-left"><span class="ticket-badge">15% OFF</span></div>
+                            <div class="ticket-right">
+                                <h4>Meriendas Berlinesas</h4>
+                                <p>Válido para meriendas consumidas en el local.</p>
+                                <button class="ticket-btn" onclick="toast('Cupón Meriendas Berlinesas')">Usar Cupón</button>
+                            </div>
+                        </div>
+                        <div class="ticket-coupon coupon-purple">
+                            <div class="ticket-left"><span class="ticket-badge">2x1</span></div>
+                            <div class="ticket-right">
+                                <h4>Días de Vinilos</h4>
+                                <p>2x1 en café filtrado de especialidad durante los eventos.</p>
+                                <button class="ticket-btn" onclick="toast('Cupón 2x1 Filtrados')">Usar Cupón</button>
+                            </div>
+                        </div>
+                        <div class="ticket-coupon coupon-brown">
+                            <div class="ticket-left"><span class="ticket-badge">Gratis</span></div>
+                            <div class="ticket-right">
+                                <h4>Café de Especialidad</h4>
+                                <p>En tu cuarta compra escaneando el código de la app.</p>
+                                <button class="ticket-btn" onclick="toast('Cupón Café Gratis')">Usar Cupón</button>
+                            </div>
+                        </div>
+                        <div class="ticket-coupon coupon-pink">
+                            <div class="ticket-left"><span class="ticket-badge">10% OFF</span></div>
+                            <div class="ticket-right">
+                                <h4>Pastelería Artesanal</h4>
+                                <p>Descuento aplicable en tortas y porciones seleccionadas.</p>
+                                <button class="ticket-btn" onclick="toast('Cupón Pastelería')">Usar Cupón</button>
+                            </div>
+                        </div>
+                        <div class="ticket-coupon coupon-teal">
+                            <div class="ticket-left"><span class="ticket-badge">$500 dsc</span></div>
+                            <div class="ticket-right">
+                                <h4>Take Away Rápido</h4>
+                                <p>Exclusivo para retirar por mostrador en Sucursal Moreno.</p>
+                                <button class="ticket-btn" onclick="toast('Cupón Take Away')">Usar Cupón</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div id="pantalla-pedidos" class="app-screen">
+                
+                <div class="order-hero-banner">
+                    <img src="cafe.jpg" alt="Portada de Pedidos" class="hero-bg-img">
+                    <div class="hero-text-layer">
+                        <h2>PEDÍ FÁCIL,<br>RETIRÁ O RECIBÍ<br>TU PEDIDO</h2>
+                        <button class="hero-action-btn" onclick="toast('Menú de Pedido Rápido')">PEDÍ AHORA</button>
+                    </div>
+                </div>
+
+                <div class="order-view-scroll-box">
+                    <section class="app-section">
+                        <h2 class="section-title" style="margin-top: 8px; margin-bottom: 16px;">¿Cómo querés recibir tu pedido?</h2>
+                        
+                        <div class="order-card">
+                            <div class="order-header">
+                                <span class="order-number">Pedido #4821</span>
+                                <span class="order-status badge-preparing">En preparación ⏳</span>
+                            </div>
+                            
+                            <div class="delivery-time-zone">
+                                <span class="time-large">15 - 25 min</span>
+                                <p class="time-label">Tiempo estimado de entrega</p>
+                            </div>
+
+                            <div class="delivery-toggle-container">
+                                <button id="toggle-retiro" class="toggle-btn active" onclick="seleccionarMetodo('retiro')">🚶‍♂️ Retirar Local</button>
+                                <button id="toggle-delivery" class="toggle-btn" onclick="seleccionarMetodo('delivery')">🛵 Delivery</button>
+                            </div>
+
+                            <div id="info-entrega-panel" class="delivery-info-panel">
+                                📍 Pasás a retirar por: <strong>Boulevard Evita 79, Moreno</strong>
+                            </div>
+
+                            <div class="order-details-summary">
+                                <h5>Tu Pedido:</h5>
+                                <div class="summary-row">
+                                    <span>1x Café Filtrado Artesanal</span>
+                                    <span>$2.500</span>
+                                </div>
+                                <div class="summary-row">
+                                    <span>2x Berlinesa con Dulce de Leche</span>
+                                    <span>$3.600</span>
+                                </div>
+                                <div class="summary-row-total">
+                                    <span>Total Abonado</span>
+                                    <span>$6.100</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+            </div>
+
+        </div>
+
+        <nav class="bottom-nav">
+            <button id="btn-nav-inicio" class="nav-item" onclick="cambiarPantalla('pantalla-inicio', this)">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Inicio</span>
+            </button>
+            <button id="btn-nav-menu" class="nav-item active" onclick="cambiarPantalla('pantalla-menu', this)">
+                <span class="nav-icon">☕</span>
+                <span class="nav-label">Menú</span>
+            </button>
+            <button id="btn-nav-cupones" class="nav-item" onclick="cambiarPantalla('pantalla-cupones', this)">
+                <span class="nav-icon">🎟️</span>
+                <span class="nav-label">Cupones</span>
+            </button>
+            <button id="btn-nav-pedidos" class="nav-item" onclick="cambiarPantalla('pantalla-pedidos', this)">
+                <span class="nav-icon">🥤</span>
+                <span class="nav-label">Pedidos</span>
+            </button>
+        </nav>
+
+        <div id="toast-notification" class="toast-hidden">Agregado con éxito</div>
+    </div>
+
+    <script>
+        function cambiarPantalla(pantallaId, botonActivo) {
+            const pantallas = document.querySelectorAll('.app-screen');
+            pantallas.forEach(screen => screen.classList.remove('active'));
+            
+            document.getElementById(pantallaId).classList.add('active');
+            
+            const botones = document.querySelectorAll('.nav-item');
+            botones.forEach(btn => btn.classList.remove('active'));
+            
+            if(typeof botonActivo === 'string') {
+                document.getElementById(botonActivo).classList.add('active');
+            } else {
+                botonActivo.classList.add('active');
+            }
+        }
+
+        function seleccionarMetodo(tipo) {
+            const btnRetiro = document.getElementById('toggle-retiro');
+            const btnDelivery = document.getElementById('toggle-delivery');
+            const panel = document.getElementById('info-entrega-panel');
+
+            if (tipo === 'retiro') {
+                btnRetiro.classList.add('active');
+                btnDelivery.classList.remove('active');
+                panel.innerHTML = `📍 Pasás a retirar por: <strong>Boulevard Evita 79, Moreno</strong>`;
+            } else {
+                btnDelivery.classList.add('active');
+                btnRetiro.classList.remove('active');
+                panel.innerHTML = `🛵 Se envía hacia tu ubicación cargada en el perfil habitual.`;
+            }
+        }
+
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar-menu');
+            const overlay = document.getElementById('sidebar-overlay');
+            
+            if(sidebar.classList.contains('open')) {
+                sidebar.classList.remove('open');
+                overlay.className = "sidebar-overlay-hidden";
+            } else {
+                sidebar.classList.add('open');
+                overlay.className = "sidebar-overlay-visible";
+            }
+        }
+
+        function toast(mensaje) {
+            const t = document.getElementById('toast-notification');
+            t.innerText = `${mensaje} seleccionado con éxito 🛒`;
+            t.className = "toast-visible";
+            setTimeout(() => { t.className = "toast-hidden"; }, 2000);
+        }
+    </script>
+</body>
+</html>
